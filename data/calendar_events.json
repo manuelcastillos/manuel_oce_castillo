@@ -1,13 +1,5 @@
 [
   {
-    "summary": "Reu con mi tesista favorita",
-    "start": "2025-12-01T10:25:00-03:00",
-    "end": "2025-12-01T11:25:00-03:00",
-    "location": "https://meet.google.com/udo-ybvb-uzd",
-    "description": "",
-    "recurring": true
-  },
-  {
     "summary": "Oceanografía Satelital",
     "start": "2025-12-03T10:00:00-03:00",
     "end": "2025-12-03T12:00:00-03:00",
@@ -96,18 +88,18 @@
     "recurring": true
   },
   {
-    "summary": "Defensa TFG Marcela Rojas",
-    "start": "2025-12-19T09:30:00-03:00",
-    "end": "2025-12-19T12:30:00-03:00",
-    "location": "https://reuna.zoom.us/j/86379344919?pwd=fHCVPtijTCcNCDoHt2eZCXe5awPxpE.1",
-    "description": "",
-    "recurring": true
-  },
-  {
     "summary": "defensa tesis Magister - Marcela Rojas",
     "start": "2025-12-19T09:30:00-03:00",
     "end": "2025-12-19T11:00:00-03:00",
     "location": "",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "Defensa TFG Marcela Rojas",
+    "start": "2025-12-19T09:30:00-03:00",
+    "end": "2025-12-19T12:30:00-03:00",
+    "location": "https://reuna.zoom.us/j/86379344919?pwd=fHCVPtijTCcNCDoHt2eZCXe5awPxpE.1",
     "description": "",
     "recurring": true
   },
@@ -1272,7 +1264,7 @@
     "recurring": true
   },
   {
-    "summary": "PRODIGY Ocean Data - Field School intro",
+    "summary": "Canceled: PRODIGY Ocean Data - Field School intro",
     "start": "2026-12-01T11:00:00-07:00",
     "end": "2026-12-01T12:30:00-07:00",
     "location": "https://ubc.zoom.us/j/6512211268?pwd=MSsrMGxqWFZ0RTRkNGwxcHEwK1ZSZz09",
