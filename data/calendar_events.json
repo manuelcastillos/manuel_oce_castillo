@@ -1,29 +1,5 @@
 [
   {
-    "summary": "Reunion anual CIO",
-    "start": "2025-12-15T09:00:00-03:00",
-    "end": "2025-12-15T13:00:00-03:00",
-    "location": "",
-    "description": "",
-    "recurring": true
-  },
-  {
-    "summary": "Defensa TFG 2 - Constanza Escobedo",
-    "start": "2025-12-15T15:00:00-03:00",
-    "end": "2025-12-15T16:00:00-03:00",
-    "location": "Reunión de Microsoft Teams",
-    "description": "",
-    "recurring": true
-  },
-  {
-    "summary": "Presentacion TFG 2 - Simon Reyes",
-    "start": "2025-12-15T16:15:00-03:00",
-    "end": "2025-12-15T17:30:00-03:00",
-    "location": "Reunión de Microsoft Teams",
-    "description": "",
-    "recurring": true
-  },
-  {
     "summary": "Reunión Team Oceanografía",
     "start": "2025-12-18T09:00:00-03:00",
     "end": "2025-12-18T10:00:00-03:00",
@@ -864,18 +840,18 @@
     "recurring": true
   },
   {
-    "summary": "Evento cancelado con nota: Presentacion TFG1 (Ignacio Bravo) lun 6 de jul de 2026 10:00 - 11:00 (CLT) (manuel.castillo@uv.cl)",
-    "start": "2026-07-06T10:00:00-04:00",
-    "end": "2026-07-06T11:00:00-04:00",
-    "location": "",
-    "description": "",
-    "recurring": true
-  },
-  {
     "summary": "Presentación TFG3  Claudia Rozas",
     "start": "2026-07-06T10:00:00-04:00",
     "end": "2026-07-06T11:30:00-04:00",
     "location": "https://meet.google.com/jsn-woen-auu",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "Evento cancelado con nota: Presentacion TFG1 (Ignacio Bravo) lun 6 de jul de 2026 10:00 - 11:00 (CLT) (manuel.castillo@uv.cl)",
+    "start": "2026-07-06T10:00:00-04:00",
+    "end": "2026-07-06T11:00:00-04:00",
+    "location": "",
     "description": "",
     "recurring": true
   },
@@ -1304,10 +1280,26 @@
     "recurring": true
   },
   {
+    "summary": "reunio Luis Valencia",
+    "start": "2026-12-16T10:00:00-03:00",
+    "end": "2026-12-16T10:45:00-03:00",
+    "location": "",
+    "description": "",
+    "recurring": true
+  },
+  {
     "summary": "Planificación año 2027/Titulación 1",
     "start": "2026-12-16T14:00:00-03:00",
     "end": "2026-12-16T15:00:00-03:00",
     "location": "Reunión de Microsoft Teams",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "Reunión ECA63 - INACH RT_05-25",
+    "start": "2026-12-17T11:00:00-03:00",
+    "end": "2026-12-17T12:00:00-03:00",
+    "location": "https://meet.google.com/rjq-mpyq-uvi",
     "description": "",
     "recurring": true
   },
