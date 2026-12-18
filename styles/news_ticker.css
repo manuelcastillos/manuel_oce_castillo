@@ -39,7 +39,7 @@
     display: flex;
     white-space: nowrap;
     width: max-content;
-    animation: ticker 15s linear infinite;
+    animation: ticker 35s linear infinite;
 }
 
 .news-ticker-track:hover {
