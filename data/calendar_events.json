@@ -1,97 +1,9 @@
 [
   {
-    "summary": "Clases Ecología Playa Ancha, tema series de tiempo",
-    "start": "2025-11-25",
-    "end": "2025-11-26",
-    "location": "",
-    "description": "",
-    "recurring": true
-  },
-  {
-    "summary": "Presentacion Final del Curso Tutoriado  Mgister Oce",
-    "start": "2025-11-26",
-    "end": "2025-11-27",
-    "location": "",
-    "description": "",
-    "recurring": true
-  },
-  {
-    "summary": "Oceanografía Satelital",
-    "start": "2025-11-26T15:00:00-03:00",
-    "end": "2025-11-26T17:00:00-03:00",
-    "location": "",
-    "description": "",
-    "recurring": true
-  },
-  {
     "summary": "Reunión Team Oceanografía",
-    "start": "2025-11-27T09:00:00-03:00",
-    "end": "2025-11-27T10:00:00-03:00",
-    "location": "https://reuna.zoom.us/j/82486864086",
-    "description": "",
-    "recurring": true
-  },
-  {
-    "summary": "Reu con mi tesista favorita",
-    "start": "2025-12-01T10:25:00-03:00",
-    "end": "2025-12-01T11:25:00-03:00",
-    "location": "https://meet.google.com/udo-ybvb-uzd",
-    "description": "",
-    "recurring": true
-  },
-  {
-    "summary": "Oceanografía Satelital",
-    "start": "2025-12-03T10:00:00-03:00",
-    "end": "2025-12-03T12:00:00-03:00",
-    "location": "",
-    "description": "",
-    "recurring": true
-  },
-  {
-    "summary": " Reunión Team Oceanografía",
-    "start": "2025-12-04T09:00:00-03:00",
-    "end": "2025-12-04T10:00:00-03:00",
-    "location": "https://reuna.zoom.us/j/87034511003",
-    "description": "",
-    "recurring": true
-  },
-  {
-    "summary": "Congreso Oceanografía Física, Meteorología y Clima ",
-    "start": "2025-12-09T18:00:00-03:00",
-    "end": "2025-12-09T19:00:00-03:00",
-    "location": "https://meet.google.com/xxc-vinz-ffv",
-    "description": "",
-    "recurring": true
-  },
-  {
-    "summary": "Reunión Team Oceanografía",
-    "start": "2025-12-11T09:00:00-03:00",
-    "end": "2025-12-11T10:00:00-03:00",
-    "location": "https://reuna.zoom.us/j/88277003145",
-    "description": "",
-    "recurring": true
-  },
-  {
-    "summary": "Reunion anual CIO",
-    "start": "2025-12-15T09:00:00-03:00",
-    "end": "2025-12-15T13:00:00-03:00",
-    "location": "",
-    "description": "",
-    "recurring": true
-  },
-  {
-    "summary": "Defensa TFG 2 - Constanza Escobedo",
-    "start": "2025-12-15T15:00:00-03:00",
-    "end": "2025-12-15T16:00:00-03:00",
-    "location": "Reunión de Microsoft Teams",
-    "description": "",
-    "recurring": true
-  },
-  {
-    "summary": "Presentacion TFG 2 - Simon Reyes",
-    "start": "2025-12-15T16:15:00-03:00",
-    "end": "2025-12-15T17:30:00-03:00",
-    "location": "Reunión de Microsoft Teams",
+    "start": "2025-12-18T09:00:00-03:00",
+    "end": "2025-12-18T10:00:00-03:00",
+    "location": "https://reuna.zoom.us/j/87988492529",
     "description": "",
     "recurring": true
   },
@@ -100,14 +12,6 @@
     "start": "2025-12-18T09:00:00-03:00",
     "end": "2025-12-18T10:30:00-03:00",
     "location": "Reunión de Microsoft Teams",
-    "description": "",
-    "recurring": true
-  },
-  {
-    "summary": "Reunión Team Oceanografía",
-    "start": "2025-12-18T09:00:00-03:00",
-    "end": "2025-12-18T10:00:00-03:00",
-    "location": "https://reuna.zoom.us/j/87988492529",
     "description": "",
     "recurring": true
   },
@@ -488,7 +392,7 @@
     "recurring": true
   },
   {
-    "summary": "Reunión",
+    "summary": "Evento cancelado: Reunión mié 15 de abr de 2026 11:00 - 12:00 (CLT) (manuel.castillo@uv.cl)",
     "start": "2026-04-15T11:00:00-04:00",
     "end": "2026-04-15T12:00:00-04:00",
     "location": "",
@@ -496,7 +400,7 @@
     "recurring": true
   },
   {
-    "summary": "Evento cancelado: Reunión mié 15 de abr de 2026 11:00 - 12:00 (CLT) (manuel.castillo@uv.cl)",
+    "summary": "Reunión",
     "start": "2026-04-15T11:00:00-04:00",
     "end": "2026-04-15T12:00:00-04:00",
     "location": "",
@@ -1304,7 +1208,7 @@
     "recurring": true
   },
   {
-    "summary": "PRODIGY Ocean Data - Field School intro",
+    "summary": "Canceled: PRODIGY Ocean Data - Field School intro",
     "start": "2026-12-01T11:00:00-07:00",
     "end": "2026-12-01T12:30:00-07:00",
     "location": "https://ubc.zoom.us/j/6512211268?pwd=MSsrMGxqWFZ0RTRkNGwxcHEwK1ZSZz09",
@@ -1320,10 +1224,106 @@
     "recurring": true
   },
   {
+    "summary": "presentacion Seminario Joaquina Herrera",
+    "start": "2026-12-07T11:00:00-03:00",
+    "end": "2026-12-07T11:45:00-03:00",
+    "location": "LOFISAT",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "Presentacion TFG2 Ignacio Bravo",
+    "start": "2026-12-09T10:00:00-03:00",
+    "end": "2026-12-09T11:00:00-03:00",
+    "location": "https://meet.google.com/oyi-jpbd-ooh",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "Presentacion TFG 2 Fran Search",
+    "start": "2026-12-09T13:30:00-03:00",
+    "end": "2026-12-09T14:00:00-03:00",
+    "location": "https://meet.google.com/syp-iewd-nnp",
+    "description": "",
+    "recurring": true
+  },
+  {
     "summary": "Presentacion TFG2 Josefa Nuñez",
     "start": "2026-12-09T14:30:00-03:00",
     "end": "2026-12-09T15:30:00-03:00",
     "location": "https://meet.google.com/hix-eije-xic",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "Presentación Sebastián Ramos - Proyecto TFG2",
+    "start": "2026-12-10T09:00:00-03:00",
+    "end": "2026-12-10T10:00:00-03:00",
+    "location": "https://meet.google.com/pdf-xoch-syg",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "Presentación TFG2 Michelle Amaro",
+    "start": "2026-12-10T10:00:00-03:00",
+    "end": "2026-12-10T11:00:00-03:00",
+    "location": "https://meet.google.com/jxn-ukpu-mgx",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "Taller Online | Concurso IDeA I+D 2027",
+    "start": "2026-12-10T11:00:00-03:00",
+    "end": "2026-12-10T12:00:00-03:00",
+    "location": "",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "reunio Luis Valencia",
+    "start": "2026-12-16T10:00:00-03:00",
+    "end": "2026-12-16T10:45:00-03:00",
+    "location": "",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "Reu: colaboración/orientación",
+    "start": "2026-12-16T10:00:00-03:00",
+    "end": "2026-12-16T11:00:00-03:00",
+    "location": "https://meet.google.com/ncc-bxwk-ddf",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "Planificación año 2027/Titulación 1",
+    "start": "2026-12-16T14:00:00-03:00",
+    "end": "2026-12-16T15:00:00-03:00",
+    "location": "Reunión de Microsoft Teams",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "Reunión ECA63 - INACH RT_05-25",
+    "start": "2026-12-17T11:00:00-03:00",
+    "end": "2026-12-17T12:00:00-03:00",
+    "location": "https://meet.google.com/rjq-mpyq-uvi",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "PRODIGY field school meeting #2",
+    "start": "2026-12-18T11:00:00-07:00",
+    "end": "2026-12-18T12:30:00-07:00",
+    "location": "https://ubc.zoom.us/j/6512211268?pwd=MSsrMGxqWFZ0RTRkNGwxcHEwK1ZSZz09",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "Colaboración Fondecyt Regular",
+    "start": "2026-12-22T10:00:00-03:00",
+    "end": "2026-12-22T11:00:00-03:00",
+    "location": "https://meet.google.com/koc-qkjj-fbp",
     "description": "",
     "recurring": true
   },
