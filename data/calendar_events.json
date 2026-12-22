@@ -1,21 +1,5 @@
 [
   {
-    "summary": "Congreso de Meteorología 2026",
-    "start": "2025-12-22T10:00:00-03:00",
-    "end": "2025-12-22T11:00:00-03:00",
-    "location": "https://econgressvenue.zoom.us/j/87181909998?pwd=0DboMkX27akn9qbV2Fc7DpeEVjR1wI.1",
-    "description": "",
-    "recurring": true
-  },
-  {
-    "summary": "Defensa tesis Debbie Aceituno",
-    "start": "2025-12-22T15:00:00-03:00",
-    "end": "2025-12-22T16:00:00-03:00",
-    "location": "",
-    "description": "",
-    "recurring": true
-  },
-  {
     "summary": "reunion con Paz y su grupo",
     "start": "2025-12-23T11:00:00-03:00",
     "end": "2025-12-23T12:00:00-03:00",
@@ -1268,6 +1252,14 @@
     "start": "2026-12-22T10:00:00-03:00",
     "end": "2026-12-22T11:00:00-03:00",
     "location": "https://meet.google.com/koc-qkjj-fbp",
+    "description": "",
+    "recurring": true
+  },
+  {
+    "summary": "Evaluar las tesis de: Cristine Gaultier, Pablo Herrera, Fabián Canales",
+    "start": "2026-12-23",
+    "end": "2026-12-24",
+    "location": "",
     "description": "",
     "recurring": true
   },
